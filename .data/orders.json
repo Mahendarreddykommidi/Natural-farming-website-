@@ -1,0 +1,63 @@
+[
+  {
+    "id": "ord_1795783163382",
+    "userId": "guest",
+    "orderNumber": "NR-163382",
+    "customerName": "Ananya Sharma",
+    "customerEmail": "ananya@example.com",
+    "customerPhone": "9876543210",
+    "subtotal": 680,
+    "discount": 0,
+    "couponCode": "",
+    "shippingFee": 60,
+    "tax": 0,
+    "totalAmount": 740,
+    "paymentMethod": "razorpay",
+    "shippingAddress": {
+      "fullName": "Ananya Sharma",
+      "phone": "9876543210",
+      "email": "ananya@example.com",
+      "houseNumber": "42B",
+      "street": "12th Main Indiranagar",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": "560001",
+      "deliveryInstructions": ""
+    },
+    "items": [
+      {
+        "productId": "prod-04",
+        "farmerId": "farmer-ramakrishna-raju",
+        "farmerName": "Kaveri Heritage Millet Collective",
+        "productName": "Foxtail Millet",
+        "variant": "5kg",
+        "quantity": 1,
+        "unitPrice": 680,
+        "subtotal": 680,
+        "image": "/src/assets/images/cat_millets_grains_1795782119514.jpg"
+      }
+    ],
+    "estimatedDelivery": "2–3 business days (metro zone)",
+    "farmerIds": [
+      "farmer-ramakrishna-raju"
+    ],
+    "createdAt": "2026-11-27T12:39:23.382Z",
+    "paymentStatus": "paid",
+    "orderStatus": "Payment Confirmed",
+    "razorpayOrderId": "order_nr_658927fd3e733aee",
+    "razorpayPaymentId": "pay_nr_3d720d510b29",
+    "updatedAt": "2026-11-27T12:39:28.482Z",
+    "timeline": [
+      {
+        "status": "Order Placed",
+        "timestamp": "2026-11-27T12:39:28.482Z",
+        "note": "Order received by NatureRoots marketplace."
+      },
+      {
+        "status": "Payment Confirmed",
+        "timestamp": "2026-11-27T12:39:28.482Z",
+        "note": "Payment verified (pay_nr_3d720d510b29)."
+      }
+    ]
+  }
+]

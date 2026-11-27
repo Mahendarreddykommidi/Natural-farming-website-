@@ -1,0 +1,6 @@
+{
+  "name": "NatureRoots – Farm Fresh & Naturally Grown",
+  "description": "Direct-to-consumer natural farming marketplace connecting farmers with customers for chemical-free produce, grains, cold-pressed oils, and farm essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
